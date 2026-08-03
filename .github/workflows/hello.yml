@@ -1,0 +1,33 @@
+name: helloworld
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+
+    step:
+      - name: checkout the code 
+        uses: actions/checkout@v4
+
+
+      - name: print helloworld
+        run : echo "Hello world from the githubactions"
+
+      - name: print the date
+        run : date
+
+      - name : current directory
+        run : pwd
+        run: ls -a
+        run: whoami
+
+
+      - name: print the branch name 
+        run: echo "Triggerd from the branch ${{github.ref_name}}
+
+
+
+

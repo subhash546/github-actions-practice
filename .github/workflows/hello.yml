@@ -30,7 +30,7 @@ jobs:
 
 
       - name: print the branch name 
-        run: echo "Triggerd from the branch ${{github.ref_name}}
+        run: echo "Triggerd from the branch ${{github.ref_name}}"
 
 
 

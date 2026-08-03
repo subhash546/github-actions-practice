@@ -20,9 +20,13 @@ jobs:
         run : date
 
       - name : current directory
-        run : pwd
-        run: ls -a
-        run: whoami
+        run : |
+          pwd
+          ls -la
+          whoami
+          hostname
+          uname -a
+        
 
 
       - name: print the branch name 
